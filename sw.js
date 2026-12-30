@@ -36,7 +36,7 @@ self.addEventListener("fetch", (event) => {
 
   const isHtml =
     event.request.mode === "navigate" ||
-    url.pathname.endsWith("/dadi.html") ||
+    url.pathname.endsWith("/hadi.html") ||
     url.pathname.endsWith("/index.html") ||
     url.pathname.endsWith("/");
 
@@ -50,10 +50,10 @@ self.addEventListener("fetch", (event) => {
           }
           return response;
         })
-        .catch(() => caches.match("./dadi.html"))
+        .catch(() => caches.match("./hadi.html"))
     );
     return;
-  }
+  }const copy = response.clone();
 
   event.respondWith(
     caches.match(event.request).then((cached) => {
