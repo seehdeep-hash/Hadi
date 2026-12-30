@@ -1,7 +1,7 @@
 const CACHE_NAME = "hadi-yahya-v7";
 const ASSETS = [
   "./",
-  "./dadi.html",
+  "./index.html",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png"
