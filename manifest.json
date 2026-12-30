@@ -1,0 +1,27 @@
+{
+  "name": "هادٍ — مراتب الإسلام الخمسة",
+  "short_name": "هادٍ",
+  "description": "تطبيق قياس ذاتي وتزكية مبني على مراتب الإسلام الخمسة — إعداد وتأليف يحيى البحيري",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./hadi.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f6f3",
+  "theme_color": "#163f32",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
