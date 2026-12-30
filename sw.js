@@ -46,11 +46,11 @@ self.addEventListener("fetch", (event) => {
         .then((response) => {
           if (response && response.status === 200) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put("./dadi.html", copy));
+            caches.open(CACHE_NAME).then((cache) => cache.put("./index.html", copy));
           }
           return response;
         })
-        .catch(() => caches.match("./hadi.html"))
+        .catch(() => caches.match("./index.html"))
     );
     return;
   }const copy = response.clone();
