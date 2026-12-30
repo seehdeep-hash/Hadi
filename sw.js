@@ -1,4 +1,4 @@
-const CACHE_NAME = "hadi-yahya-v7";
+const CACHE_NAME = "hadi-yahya-v8";
 const ASSETS = [
   "./",
   "./index.html",
@@ -53,7 +53,7 @@ self.addEventListener("fetch", (event) => {
         .catch(() => caches.match("./index.html"))
     );
     return;
-  }const copy = response.clone();
+  }
 
   event.respondWith(
     caches.match(event.request).then((cached) => {
