@@ -4,7 +4,7 @@
   "description": "تطبيق قياس ذاتي وتزكية مبني على مراتب الإسلام الخمسة — إعداد وتأليف يحيى البحيري",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./hadi.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
